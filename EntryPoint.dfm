@@ -1,7 +1,7 @@
-object Form1: TForm1
+object Form2: TForm2
   Left = 0
   Top = 0
-  Caption = 'Form1'
+  Caption = 'EntryPoint'
   ClientHeight = 441
   ClientWidth = 624
   Color = clBtnFace
@@ -11,13 +11,13 @@ object Form1: TForm1
   Font.Name = 'Segoe UI'
   Font.Style = []
   TextHeight = 15
-  object Button1: TButton
+  object btnTestar: TButton
     Left = 280
     Top = 232
     Width = 75
     Height = 25
-    Caption = 'Button1'
+    Caption = 'Teste'
     TabOrder = 0
-    OnClick = Button1Click
+    OnClick = btnTestarClick
   end
 end
