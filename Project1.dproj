@@ -123,10 +123,17 @@
         <DelphiCompile Include="$(MainSource)">
             <MainSource>MainSource</MainSource>
         </DelphiCompile>
-        <DCCReference Include="Unit1.pas">
-            <Form>Form1</Form>
+        <DCCReference Include="EntryPoint.pas">
+            <Form>Form2</Form>
             <FormType>dfm</FormType>
         </DCCReference>
+        <DCCReference Include="RestClient\RestClient.Example.pas"/>
+        <DCCReference Include="CleanArch\Builder.pas"/>
+        <DCCReference Include="CleanArch\Application\UseCase\CriaProdutoUseCase.pas"/>
+        <DCCReference Include="CleanArch\Domain\Entities\ProdutoEntity.pas"/>
+        <DCCReference Include="CleanArch\Infraestructure\DI\ContainerDI.pas"/>
+        <DCCReference Include="CleanArch\Infraestructure\Repositories\ProdutoRepository.pas"/>
+        <DCCReference Include="CleanArch\Domain\Repositories\IProdutoRepository.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>

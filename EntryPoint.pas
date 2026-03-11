@@ -4,7 +4,8 @@ interface
 
 uses
   Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
-  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, RestClient.Example;
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, Vcl.StdCtrls, RestClient.Example, Builder,
+  IUseCase, DEXT.DI.Interfaces, ProdutoEntity, ContainerDI;
 
 type
   TForm2 = class(TForm)
@@ -24,8 +25,15 @@ implementation
 {$R *.dfm}
 
 procedure TForm2.btnTestarClick(Sender: TObject);
+var
+  LProvider: IServiceProvider;
+  LBuscarProdutoUseCase: IBuscarProdutoUseCase;
+  LProdutoResult: TProduto;
 begin
-  TRestClientExample.EfetuaRequisicao;
+  LProvider := TBuilderApplication.Initialize;
+
+  LBuscarProdutoUseCase := TContainerDI.Resolve<IBuscarProdutoUseCase>(LProvider);
+  LProdutoResult := LBuscarProdutoUseCase.Executar(123);
 end;
 
 end.

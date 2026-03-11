@@ -1,9 +1,43 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <BorlandProject>
-  <Transactions>
-    <Transaction>2026/03/04 13:39:48.955,=C:\Users\Lucas Korz\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
-    <Transaction>2026/03/04 16:56:54.317,C:\Source\ProjectsDelphi\Unit1.pas=C:\Users\Lucas Korz\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
-    <Transaction>2026/03/04 16:56:54.317,C:\Source\ProjectsDelphi\Unit1.dfm=C:\Users\Lucas Korz\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
-    <Transaction>2026/03/04 16:56:57.856,C:\Source\ProjectsDelphi\Project1.dproj=C:\Users\Lucas Korz\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+	<Transactions>
+    <Transaction>2026/03/04 13:39:48.000.955,=C:\Users\Lucas Korz\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2026/03/04 16:56:54.000.317,C:\Users\Lucas Korz\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/04 16:56:54.000.317,C:\Users\Lucas Korz\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Source\ProjectsDelphi\Unit1.dfm</Transaction>
+    <Transaction>2026/03/04 16:56:57.000.856,C:\Users\Lucas Korz\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Source\ProjectsDelphi\Project1.dproj</Transaction>
+    <Transaction>2026/03/04 17:03:16.000.187,C:\Source\ProjectsDelphi\Unit1.pas=</Transaction>
+    <Transaction>2026/03/04 17:03:22.000.103,=C:\Source\ProjectsDelphi\RestClient\Unit1.pas</Transaction>
+    <Transaction>2026/03/04 17:06:45.000.813,=C:\Source\ProjectsDelphi\Unit2.pas</Transaction>
+    <Transaction>2026/03/04 17:06:54.000.607,C:\Source\ProjectsDelphi\Unit2.pas=C:\Source\ProjectsDelphi\EntryPoint.pas</Transaction>
+    <Transaction>2026/03/04 17:06:54.000.607,C:\Source\ProjectsDelphi\Unit2.dfm=C:\Source\ProjectsDelphi\EntryPoint.dfm</Transaction>
+    <Transaction>2026/03/04 17:07:16.000.458,C:\Source\ProjectsDelphi\RestClient\Unit1.pas=</Transaction>
+    <Transaction>2026/03/04 17:07:51.000.397,=C:\Source\ProjectsDelphi\RestClient\RestClient.Unit.pas</Transaction>
+    <Transaction>2026/03/04 17:12:34.000.487,C:\Source\ProjectsDelphi\RestClient\RestClient.Unit.pas=</Transaction>
+    <Transaction>2026/03/04 17:12:48.000.545,=C:\Source\ProjectsDelphi\RestClient\RestClientUnit.pas.pas</Transaction>
+    <Transaction>2026/03/04 17:12:55.000.738,C:\Source\ProjectsDelphi\RestClient\RestClientUnit.pas.pas=</Transaction>
+    <Transaction>2026/03/04 17:13:38.000.663,=C:\Source\ProjectsDelphi\RestClient\RestClientUnit.pas</Transaction>
+    <Transaction>2026/03/04 17:13:49.000.300,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/04 17:14:22.000.173,C:\Source\ProjectsDelphi\Unit1.pas=C:\Source\ProjectsDelphi\RestClient\RestClient.Example.pas</Transaction>
+    <Transaction>2026/03/04 17:16:15.000.547,C:\Source\ProjectsDelphi\RestClient\RestClientUnit.pas=</Transaction>
+    <Transaction>2026/03/10 13:18:26.000.581,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/10 13:18:44.000.081,C:\Source\ProjectsDelphi\Unit1.pas=C:\Source\ProjectsDelphi\CleanArch\Application\UseCase\CriaProdutoUseCase.pas</Transaction>
+    <Transaction>2026/03/10 13:18:55.000.565,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/10 13:19:11.000.856,C:\Source\ProjectsDelphi\Unit1.pas=C:\Source\ProjectsDelphi\CleanArch\Domain\Entities\ProdutoEntity.pas</Transaction>
+    <Transaction>2026/03/10 13:19:17.000.231,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/10 13:19:29.000.546,C:\Source\ProjectsDelphi\Unit1.pas=C:\Source\ProjectsDelphi\CleanArch\Domain\Repositories\ProdutoRepository.pas</Transaction>
+    <Transaction>2026/03/10 13:19:37.000.198,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/10 13:19:54.000.889,C:\Source\ProjectsDelphi\Unit1.pas=C:\Source\ProjectsDelphi\CleanArch\Infraestructure\DI\ContainerDI.pas</Transaction>
+    <Transaction>2026/03/10 13:19:58.000.209,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/10 13:20:34.000.068,C:\Source\ProjectsDelphi\CleanArch\Domain\Repositories\ProdutoRepository.pas=</Transaction>
+    <Transaction>2026/03/10 13:20:44.000.721,C:\Source\ProjectsDelphi\Unit1.pas=C:\Source\ProjectsDelphi\CleanArch\Infraestructure\Repositories\ProdutoRepository.pas</Transaction>
+    <Transaction>2026/03/10 13:20:55.000.926,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/10 13:21:10.000.864,C:\Source\ProjectsDelphi\Unit1.pas=C:\Source\ProjectsDelphi\CleanArch\Domain\Repositories\IProdutoRepository.pas</Transaction>
+    <Transaction>2026/03/11 11:29:50.969,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/11 11:30:08.581,C:\Source\ProjectsDelphi\CleanArch\Builder.pas=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/11 11:42:02.542,=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/11 11:42:22.186,C:\Source\ProjectsDelphi\CleanArch\Application\IUseCase.pas=C:\Source\ProjectsDelphi\Unit1.pas</Transaction>
+    <Transaction>2026/03/11 11:42:41.101,C:\Source\ProjectsDelphi\CleanArch\Application\IUseCase.pas=</Transaction>
+    <Transaction>2026/03/11 11:42:54.669,=C:\Source\ProjectsDelphi\CleanArch\Application\Interfaces\IUseCase.pas</Transaction>
+    <Transaction>2026/03/11 11:44:50.576,=C:\Source\ProjectsDelphi\CleanArch\Application\UseCase\BuscarProdutoUseCase.pas</Transaction>
   </Transactions>
 </BorlandProject>
