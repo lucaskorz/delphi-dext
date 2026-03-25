@@ -51,12 +51,12 @@ begin
   LIntf := pServiceProvider.GetServiceAsInterface(TypeInfo(T));
 
   if LIntf = nil then
-    raise Exception.Create('Serviço não resolvido.');
+    raise Exception.Create('Serviï¿½o nï¿½o resolvido.');
 
   LGuid := GetTypeData(TypeInfo(T))^.Guid;
 
   if not Supports(LIntf, LGuid, Result) then
-    raise Exception.Create('Falha ao converter serviço para a interface solicitada.');
+    raise Exception.Create('Falha ao resolver interface.');
 end;
 
 end.

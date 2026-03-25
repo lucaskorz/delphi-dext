@@ -125,15 +125,19 @@
         </DelphiCompile>
         <DCCReference Include="EntryPoint.pas">
             <Form>Form2</Form>
-            <FormType>dfm</FormType>
         </DCCReference>
         <DCCReference Include="RestClient\RestClient.Example.pas"/>
         <DCCReference Include="CleanArch\Builder.pas"/>
-        <DCCReference Include="CleanArch\Application\UseCase\CriaProdutoUseCase.pas"/>
         <DCCReference Include="CleanArch\Domain\Entities\ProdutoEntity.pas"/>
         <DCCReference Include="CleanArch\Infraestructure\DI\ContainerDI.pas"/>
         <DCCReference Include="CleanArch\Infraestructure\Repositories\ProdutoRepository.pas"/>
         <DCCReference Include="CleanArch\Domain\Repositories\IProdutoRepository.pas"/>
+        <DCCReference Include="CleanArch\Application\UseCase\BuscarProdutoUseCase.pas"/>
+        <DCCReference Include="CleanArch\Application\Interfaces\IUseCase.pas"/>
+        <DCCReference Include="CleanArch\Shared\Utils.pas"/>
+        <DCCReference Include="CleanArch\Tests\Configure.Test.pas"/>
+        <DCCReference Include="CleanArch\Tests\Produto\BuscarProdutoUseCase.Test.pas"/>
+        <DCCReference Include="ThreadingAsync\ThreadingAsync.Example.pas"/>
         <BuildConfiguration Include="Base">
             <Key>Base</Key>
         </BuildConfiguration>

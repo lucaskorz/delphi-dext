@@ -1,0 +1,11 @@
+{
+  "test": {
+    "project": "C:/Source/ProjectsDelphi/Project1.dproj",
+    "reportDir": "build/reports",
+    "coverageThreshold": 80.0,
+    "coverageExclude": [
+      "*Dext.*",
+      "*ThirdParty*"
+    ]
+  }
+}
